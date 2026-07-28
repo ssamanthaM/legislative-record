@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legislative Record — Samantha Vargas-Markham</title>
+<meta name="description" content="The complete legislative record of Samantha Vargas-Markham, Representative for the 2nd District of Cagayan, 18th Congress of the Philippines (2019–2022). 142 measures principally authored, 20 enacted into law.">
+<meta property="og:title" content="Legislative Record — Samantha Vargas-Markham">
+<meta property="og:description" content="142 measures principally authored. 20 Republic Acts. 18th Congress of the Philippines, 2019–2022.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#0E1216;
+  --panel:#141A20;
+  --panel-2:#1A2129;
+  --rule:#242D36;
+  --ink:#DFE5EB;
+  --ink-dim:#98A5B2;
+  --ink-faint:#66727E;
+  --brass:#C9A227;
+  --brass-dim:#8C7220;
+  --slate:#7E9DBA;
+  --maxw:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Newsreader",Georgia,serif;font-weight:300;
+  font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+
+/* ---------- masthead ---------- */
+.masthead{border-bottom:1px solid var(--rule);padding:72px 0 44px;position:relative;overflow:hidden}
+.masthead::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;
+  background:linear-gradient(90deg,var(--brass) 0%,var(--brass) 22%,transparent 22%)}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--brass);margin:0 0 22px}
+h1{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+  font-size:clamp(38px,7vw,76px);line-height:.98;letter-spacing:-.025em;margin:0 0 20px}
+.role{font-size:clamp(18px,2.4vw,23px);color:var(--ink-dim);margin:0 0 8px;font-weight:400}
+.role strong{color:var(--ink);font-weight:500}
+.term{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink-faint);letter-spacing:.06em}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));
+  gap:1px;background:var(--rule);border:1px solid var(--rule);margin:44px 0 0}
+.stat{background:var(--ground);padding:20px 18px}
+.stat b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+  font-size:34px;line-height:1;letter-spacing:-.02em;margin-bottom:8px}
+.stat.hero b{color:var(--brass)}
+.stat span{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-faint);line-height:1.5;display:block}
+
+/* ---------- through line ---------- */
+.thesis{padding:76px 0 68px;border-bottom:1px solid var(--rule)}
+.sec-label{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--brass);margin:0 0 30px}
+.claims{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.claim{border-top:2px solid var(--brass-dim);padding-top:20px}
+.claim h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:21px;
+  line-height:1.25;letter-spacing:-.015em;margin:0 0 12px}
+.claim p{margin:0;color:var(--ink-dim);font-size:16.5px;line-height:1.62}
+.claim p em{color:var(--ink);font-style:italic}
+
+/* ---------- laws ---------- */
+.laws-sec{padding:76px 0 68px;border-bottom:1px solid var(--rule)}
+.laws-sec h2.big{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;
+  font-size:clamp(28px,4.5vw,44px);letter-spacing:-.025em;margin:0 0 10px;line-height:1.05}
+.laws-sec .dek{color:var(--ink-dim);margin:0 0 38px;font-size:17px;max-width:62ch}
+ol.laws{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+ol.laws li{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:baseline;
+  padding:15px 0;border-bottom:1px solid var(--rule)}
+.ra{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:500;color:var(--brass);
+  letter-spacing:.02em;white-space:nowrap}
+.ratxt{font-size:16.5px;line-height:1.55;color:var(--ink-dim)}
+.ratxt strong{color:var(--ink);font-weight:500}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:40;background:rgba(14,18,22,.93);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--rule)}
+.controls-in{max-width:var(--maxw);margin:0 auto;padding:13px 28px;
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.ctl-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-faint);margin-right:2px}
+button.filter{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:.05em;
+  background:transparent;color:var(--ink-dim);border:1px solid var(--rule);
+  padding:7px 13px;cursor:pointer;transition:.16s;border-radius:2px}
+button.filter:hover{border-color:var(--ink-faint);color:var(--ink)}
+button.filter[aria-pressed="true"]{background:var(--brass);border-color:var(--brass);color:#12161A;font-weight:500}
+button.filter:focus-visible{outline:2px solid var(--slate);outline-offset:2px}
+.tally{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-faint)}
+
+/* ---------- jump nav ---------- */
+.jump{padding:38px 0 8px}
+.jump-links{display:flex;flex-wrap:wrap;gap:8px 0}
+.jump-links a{font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-faint);
+  text-decoration:none;padding:5px 12px 5px 0;margin-right:12px;border-right:1px solid var(--rule);
+  transition:color .15s}
+.jump-links a:hover{color:var(--brass)}
+
+/* ---------- register ---------- */
+.register{padding:20px 0 40px}
+.area{padding:46px 0 10px;border-top:1px solid var(--rule);margin-top:32px}
+.area-head{margin-bottom:26px;position:relative}
+.area-head h3{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:25px;
+  letter-spacing:-.018em;margin:0 0 7px;line-height:1.15}
+.area-head p{margin:0 0 10px;color:var(--ink-dim);font-size:16px;max-width:70ch}
+.count{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-faint)}
+.grouplabel{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-faint);margin:24px 0 6px;
+  padding-bottom:7px;border-bottom:1px solid var(--rule)}
+.row{display:grid;grid-template-columns:88px 1fr auto;gap:18px;align-items:baseline;
+  padding:11px 0;border-bottom:1px solid var(--rule);transition:background .14s}
+.row:hover{background:var(--panel)}
+.bill{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink-faint);letter-spacing:.02em}
+.title{font-size:16.5px;line-height:1.48;color:var(--ink-dim)}
+.loc{font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink-faint);border:1px solid var(--rule);padding:1px 6px;margin-left:9px;
+  font-style:normal;white-space:nowrap;border-radius:2px;position:relative;top:-1px}
+.row:has(.chip-law) .title{color:var(--ink)}
+
+.chip{font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.06em;
+  padding:4px 9px;white-space:nowrap;border-radius:2px;border:1px solid transparent}
+.chip-law{background:var(--brass);color:#12161A;font-weight:500}
+.chip-law2{border-color:var(--brass-dim);color:var(--brass)}
+.chip-passed{border-color:#3A4C5C;color:var(--slate)}
+.chip-pending{border-color:var(--rule);color:var(--ink-faint)}
+
+.empty{display:none;padding:30px 0;color:var(--ink-faint);font-family:"IBM Plex Mono",monospace;font-size:12px}
+.area.hidden,.row.hidden,.grouplabel.hidden{display:none}
+
+/* ---------- notes + footer ---------- */
+.notes{border-top:1px solid var(--rule);padding:64px 0 20px}
+.notes h2{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:22px;
+  letter-spacing:-.015em;margin:0 0 26px}
+.notes dl{margin:0;display:grid;gap:22px}
+.notes dt{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:16px;margin-bottom:5px}
+.notes dd{margin:0;color:var(--ink-dim);font-size:16.5px;line-height:1.6;max-width:76ch}
+footer{border-top:1px solid var(--rule);margin-top:56px;padding:34px 0 72px;
+  font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-faint)}
+footer .wrap{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--ink-dim);text-decoration:none;border-bottom:1px solid var(--rule);padding-bottom:2px}
+footer a:hover{color:var(--brass);border-color:var(--brass)}
+footer .src{margin-left:auto}
+
+@media (max-width:720px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  .controls-in{padding:11px 20px;gap:7px}
+  .tally{display:none}
+  .row{grid-template-columns:1fr auto;gap:6px 14px;padding:13px 0}
+  .bill{grid-column:1;grid-row:1;font-size:11.5px}
+  .chip{grid-column:2;grid-row:1;justify-self:end}
+  .title{grid-column:1/-1;grid-row:2;font-size:16px}
+  ol.laws li{grid-template-columns:1fr;gap:5px}
+  .masthead{padding:52px 0 36px}
+  .stat b{font-size:29px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">Republic of the Philippines · House of Representatives</p>
+    <h1>Legislative<br>Record</h1>
+    <p class="role"><strong>Samantha Vargas-Markham</strong> — Representative, 2nd District of Cagayan</p>
+    <p class="term">18th Congress · 2019–2022 · Elected at 26</p>
+
+    <div class="stats">
+      <div class="stat hero"><b>20</b><span>Republic Acts<br>enacted</span></div>
+      <div class="stat"><b>142</b><span>Measures principally<br>authored</span></div>
+      <div class="stat"><b>65+</b><span>Passed the House<br>of Representatives</span></div>
+      <div class="stat"><b>59</b><span>Measures<br>co-authored</span></div>
+      <div class="stat"><b>34</b><span>Committees<br>of referral</span></div>
+      <div class="stat"><b>68%</b><span>National scope<br>(96 of 142)</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="thesis">
+  <div class="wrap">
+    <p class="sec-label">What this record shows</p>
+    <div class="claims">
+      <div class="claim">
+        <h2>I build institutions, not positions.</h2>
+        <p>The recurring verb here is <em>establish</em> — a cabinet department, a national CDC, an energy policy institute, a judiciary marshals service, a maritime zones regime, a unified government mobile services platform. The work was designing the machinery that carries a policy after the debate ends: mandate, powers, funding, enforcement, and the compensation structure that staffs it.</p>
+      </div>
+      <div class="claim">
+        <h2>My constituency is people the system cannot see.</h2>
+        <p>Overseas workers, smallholder farmers, adopted children, indigenous communities, line workers, seafarers. The largest achievement here — a cabinet department for the 2.2 million Filipinos working abroad — is the same problem I work on now in AI governance: <em>what happens to populations a state can read as data but not as rights-holders.</em></p>
+      </div>
+      <div class="claim">
+        <h2>I legislated under emergency conditions and shipped.</h2>
+        <p>Twenty laws in three years, most during a pandemic: two Bayanihan emergency acts, three national budgets, the largest corporate tax reform in Philippine history. Crisis lawmaking is high-velocity work under incomplete information with irreversible consequences — the closest governmental analogue to shipping safety policy for a frontier technology.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="laws-sec">
+  <div class="wrap">
+    <h2 class="big">Twenty laws</h2>
+    <p class="dek">Measures principally authored that were signed into law by the President of the Philippines. One further law, RA 11525 on COVID-19 vaccine procurement, was enacted with co-authorship.</p>
+    <ol class="laws">
+<li><span class="ra">RA 11641</span><span class="ratxt">Created the <strong>Department of Migrant Workers</strong> — a cabinet-level department consolidating protection, regulation, and repatriation for overseas Filipino workers</span></li>
+<li><span class="ra">RA 11534</span><span class="ratxt"><strong>CREATE Act</strong> — the largest corporate tax reform in Philippine history; comprehensive amendment of the National Internal Revenue Code</span></li>
+<li><span class="ra">RA 11494</span><span class="ratxt"><strong>Bayanihan to Recover as One Act</strong> — the ₱165B COVID-19 response and economic recovery framework</span></li>
+<li><span class="ra">RA 11466</span><span class="ratxt"><strong>Salary Standardization Law V</strong> — restructured compensation for the entire civilian government workforce</span></li>
+<li><span class="ra">RA 11642</span><span class="ratxt"><strong>Domestic Administrative Adoption Act</strong> — moved Philippine adoption from a judicial to an administrative process</span></li>
+<li><span class="ra">RA 11524</span><span class="ratxt"><strong>Coconut Farmers and Industry Trust Fund</strong> — converted the coconut levy assets into a trust fund for farmer benefit</span></li>
+<li><span class="ra">RA 11598</span><span class="ratxt">Direct cash assistance to rice farmers tilling two hectares or less, funded from rice tariff revenues</span></li>
+<li><span class="ra">RA 11592</span><span class="ratxt">Regulatory framework for the safe operation of the LPG industry, with defined agency powers and penalties</span></li>
+<li><span class="ra">RA 11572</span><span class="ratxt">Established the <strong>Philippine Energy Research and Policy Institute</strong></span></li>
+<li><span class="ra">RA 11517</span><span class="ratxt">Emergency executive authority to expedite permits, licenses, and certifications during national emergencies</span></li>
+<li><span class="ra">RA 11519</span><span class="ratxt">Extended the effectivity of Bayanihan 2</span></li>
+<li><span class="ra">RA 11465</span><span class="ratxt">General Appropriations Act of 2020 — the national budget</span></li>
+<li><span class="ra">RA 11518</span><span class="ratxt">General Appropriations Act of 2021 — the national budget</span></li>
+<li><span class="ra">RA 11639</span><span class="ratxt">General Appropriations Act of 2022 — the national budget</span></li>
+<li><span class="ra">RA 11498</span><span class="ratxt">Doubled the bed capacity of the Cagayan Valley Medical Center, 500 → 1,000</span></li>
+<li><span class="ra">RA 11643</span><span class="ratxt">Survivorship benefits for families of deceased National Prosecution Service members</span></li>
+<li><span class="ra">RA 11462</span><span class="ratxt">Postponed the 2020 Barangay and Sangguniang Kabataan elections</span></li>
+<li><span class="ra">RA 11547</span><span class="ratxt">Declared Davao City the Chocolate and Cacao Production Capital of the Philippines</span></li>
+<li><span class="ra">RA 11542</span><span class="ratxt">Broadcast franchise, Highland Broadcasting Network Corp.</span></li>
+<li><span class="ra">RA 11506</span><span class="ratxt">Franchise for the San Miguel Aerocity international airport and airport city, Bulacan</span></li>
+    </ol>
+  </div>
+</section>
+
+<div class="controls">
+  <div class="controls-in">
+    <span class="ctl-label">Show</span>
+    <button class="filter" data-f="all" aria-pressed="true">Everything</button>
+    <button class="filter" data-f="law" aria-pressed="false">Enacted into law</button>
+    <button class="filter" data-f="passed" aria-pressed="false">Passed the House</button>
+    <button class="filter" data-f="pa" aria-pressed="false">Principally authored</button>
+    <span class="tally" id="tally"></span>
+  </div>
+</div>
+
+<div class="jump">
+  <div class="wrap">
+    <nav class="jump-links" aria-label="Jump to policy area">
+<a href="#s-MIG">Migrant Workers &amp; Overseas Filipinos</a>
+<a href="#s-INST">State Institution-Building</a>
+<a href="#s-DIG">Digital Governance &amp; Data</a>
+<a href="#s-FOR">Foreign Affairs &amp; Maritime Law</a>
+<a href="#s-FIS">Fiscal Policy &amp; Appropriations</a>
+<a href="#s-COV">Crisis Governance — COVID-19</a>
+<a href="#s-HLT">Health Systems</a>
+<a href="#s-JUS">Justice &amp; Judicial Capacity</a>
+<a href="#s-AGR">Agriculture &amp; Food Security</a>
+<a href="#s-INF">Energy, Infrastructure &amp; Regulated Industries</a>
+<a href="#s-SOC">Social Protection</a>
+<a href="#s-EDU">Education &amp; Human Capital</a>
+<a href="#s-ENT">Enterprise &amp; Regional Development</a>
+<a href="#s-CLI">Climate &amp; Environment</a>
+<a href="#s-DEM">Democratic Institutions</a>
+<a href="#s-YTH">Youth &amp; Sports</a>
+<a href="#s-CER">Recognition Resolutions</a>
+    </nav>
+  </div>
+</div>
+
+<main class="register">
+  <div class="wrap">
+<section class="area" id="s-MIG">
+<div class="area-head"><h3>Migrant Workers &amp; Overseas Filipinos</h3><p>Culminates in RA 11641, creating a cabinet department for 2.2 million Filipinos working abroad.</p>
+<span class="count">7 authored · 2 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB05832</span><span class="title">Creating the Department of Filipinos Overseas and Foreign Employment, Defining Its Mandate, Powers and Functions</span><span class="chip chip-law">RA 11641</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB07951</span><span class="title">Providing for Protection of the Remittances of Overseas Filipino Workers</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08513</span><span class="title">Providing for a New Passport Law, Repealing for the Purpose Republic Act No. 8239, Otherwise Known as the “Philippine Passport Act of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB06610</span><span class="title">Expanding the Use of the Legal Assistance Fund, Amending for the Purpose Section 26 of Republic Act No. 8042, Otherwise Known as the…</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB08252</span><span class="title">Further Amending Republic Act No. 8042, Otherwise Known as the Migrant Workers and Overseas Filipino Act of 1995, as Amended by…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB10629</span><span class="title">Establishing the Overseas Filipino Workers Hospital</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB10802</span><span class="title">Expanding the Coverage of Compulsory Insurance of Overseas Filipino Workers, Further Amending Republic Act No. 8042, Otherwise Known…</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00826</span><span class="title">Providing for Protection of the Remittances of Overseas Filipino Workers</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05968</span><span class="title">Granting Lifetime Validity of Philippine Passports Issued to Senior Citizens/Elderly, Further Amending for the Purpose Section 10 of…</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+</section>
+<section class="area" id="s-INST">
+<div class="area-head"><h3>State Institution-Building</h3><p>New departments, authorities, and research bodies — mandate, powers, funding, staffing.</p>
+<span class="count">4 authored · 5 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB04664</span><span class="title">Instituting Reforms in Real Property Valuation and Assessment in the Philippines, Reorganizing the Bureau of Local Government Finance</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB05989</span><span class="title">Creating the Department of Disaster Resilience, Defining Its Mandate, Powers and Functions</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08990</span><span class="title">Establishing Evacuation Centers in Every City and Municipality</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10729</span><span class="title">Establishing the Cordillera Autonomous Region<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00030</span><span class="title">Creating the Department of Disaster Resilience, Defining Its Powers and Functions</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB03985</span><span class="title">Strengthening and Institutionalizing the Barangay Primary Health Care Program, Providing Security of Tenure, Benefits and Incentives…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05687</span><span class="title">Establishing the Autonomous Region of the Cordillera</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05714</span><span class="title">Providing for Automatic Annual Adjustment of the Pensions of Retirees From the Government Who Are Members of the Government Service…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05715</span><span class="title">Providing for the Representation of Senior Citizens in the Different Local Government Units Amending Certain Provisions of Republic…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-DIG">
+<div class="area-head"><h3>Digital Governance &amp; Data</h3><p>Government service delivery through digital infrastructure, and the privacy guardrails around it.</p>
+<span class="count">4 authored · 0 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09142</span><span class="title">Establishing a Transcendent Unified Government Mobile Application for Government Services, Setting a Framework and Common Standards…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10098</span><span class="title">Establishing Information and Communications Technology Hubs Nationwide</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00965</span><span class="title">Strongly Urging the Department of Information and Communications Technology (Dict) to Immediately Act on Improving Internet Speed and…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01680</span><span class="title">Urging the COVID-19 Inter-Agency Task Force for the Management of Emerging Infectious Diseases to Establish a Unified National Contact…</span><span class="chip chip-pending">Adopted</span></div>
+</section>
+<section class="area" id="s-FOR">
+<div class="area-head"><h3>Foreign Affairs &amp; Maritime Law</h3><p>UNCLOS implementation, maritime jurisdiction, and the legal architecture of sovereignty claims.</p>
+<span class="count">4 authored · 0 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09981</span><span class="title">Declaring the Maritime Zones Under the Jurisdiction of the Republic of the Philippines</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10814</span><span class="title">Establishing the Archipelagic Sea Lanes in the Philippine Archipelagic Waters, Prescribing the Rights and Obligations of Foreign Ships…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00386</span><span class="title">Recognizing the Importance of the 2019 ASEAN-Republic of Korea Commemorative Summit (Arcs) and Welcoming the Bilateral Summit Between…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00636</span><span class="title">Expressing the Sense of the House of Representatives to Support the Resumption of the Peace Talks Between the Government of the…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-FIS">
+<div class="area-head"><h3>Fiscal Policy &amp; Appropriations</h3><p>Three national budgets, corporate tax reform, customs modernization, public-sector pay.</p>
+<span class="count">11 authored · 6 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB04157</span><span class="title">Amending Sections 4, 5, 20, 22, 27, 28, 34, 40, 50, 73, 112, 117, 204, 222, 237, 237-a, 255, 256, 257, 258, 261, 263, 264, 266, 275,…</span><span class="chip chip-law">RA 11534</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB04228</span><span class="title">Appropriating Funds for the Operation of the Government of the Republic of the Philippines From January One to December Thirty-One,…</span><span class="chip chip-law">RA 11465</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB05712</span><span class="title">Modifying the Salary Schedule for Civilian Government Personnel and Authorizing the Grant of Additional Benefits</span><span class="chip chip-law">RA 11466</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB07727</span><span class="title">Appropriating Funds for the Operation of the Government of the Republic of the Philippines From January One to December Thirty-One,…</span><span class="chip chip-law">RA 11518</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB08063</span><span class="title">Extending the Effectivity of Republic Act No. 11494 Otherwise Known as the Bayanihan to Recover as One Act</span><span class="chip chip-law">RA 11519</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB10153</span><span class="title">Appropriating Funds for the Operation of the Government of the Republic of the Philippines From January One to December Thirty-One,…</span><span class="chip chip-law">RA 11639</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09411</span><span class="title">Providing for Additional Mechanisms to Accelerate the Recovery, Bolster the Resiliency of the Philippine Economy</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09556</span><span class="title">Providing for a New Charter of the Development Bank of the Philippines, Repealing for the Purpose Executive Order No. 81, as Amended</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB08014</span><span class="title">Extending the Effectivity of Bayanihan 2 Amending for This Purpose Republic Act No. 11494 Otherwise Known as the Bayanihan to Recover…</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB08217</span><span class="title">Extending the Availability of Appropriations Under Republic Act No. 11494, Otherwise Known as the “Bayanihan to Recover as One Act</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB09322</span><span class="title">Amending Sections 102, 104, 119(B), 201, 209, 307, 402, 407, 423, 427, 431, 800(G), 802, 806, 900, 1100, 1111, 1117, 1118, 1129, 1131,…</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="law" data-role="ca"><span class="bill">HB08648</span><span class="title">Expediting the Purchase and Administration of Vaccines for the Protection Against the Coronavirus Disease 2019 by Providing Exemptions…</span><span class="chip chip-law">RA 11525</span></div>
+<div class="row" data-status="law2" data-role="ca"><span class="bill">HB00313</span><span class="title">Amending Sections 4, 5, 20, 22, 27, 28, 34, 40, 50, 73, 112, 117, 204, 222, 237, 237-a, 255, 256, 257, 258, 260, 261, 262, 263, 264,…</span><span class="chip chip-law2">Folded into law</span></div>
+<div class="row" data-status="passed" data-role="ca"><span class="bill">HB00304</span><span class="title">Amending Sections 22, 24, 25, 27, 28, 29, 30, 32, 34, 37, 38, 39, 42, 51, 52, 54, 56, 57, 73, 108, 121, 122, 123, 174, 176, 179, 181,…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB02477</span><span class="title">Increasing the Basic Salary of the Public School Teachers and Providing Funds Thereof</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB08031</span><span class="title">Providing for Additional Mechanisms to Accelerate the Recovery and Bolster the Resiliency of the Philippine Economy, Providing Funds…</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB08628</span><span class="title">Providing for Additional Mechanisms to Accelerate the Recovery and Bolster the Resiliency of the Philippine Economy, Providing Funds…</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+</section>
+<section class="area" id="s-COV">
+<div class="area-head"><h3>Crisis Governance — COVID-19</h3><p>Emergency lawmaking at speed: two Bayanihan acts, stimulus design, workplace public health.</p>
+<span class="count">5 authored · 8 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB06953</span><span class="title">Providing for COVID-19 Response and Recovery Interventions and Providing Mechanisms to Accelerate the Recovery and Bolster the…</span><span class="chip chip-law">RA 11494</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB07884</span><span class="title">Authorizing the President to Expedite the Processing and Issuance of National and Local Permits, Licenses and Certifications in Times…</span><span class="chip chip-law">RA 11517</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB06815</span><span class="title">Establishing an Economic Stimulus Strategy for the Country&#x27;S Growth and Development in the Aftermath of COVID-19</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB06864</span><span class="title">Establishing Policies, Regulations, and Public Health Safeguards for the Better Normal in the Workplace, Public Places and Communities…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB06920</span><span class="title">Establishing a COVID-19 Unemployment Reduction Economic Stimulus (Cures) Fund and Instituting Mechanisms for the Implementation Thereof</span><span class="chip chip-passed">Passed House</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="law" data-role="ca"><span class="bill">HB06953</span><span class="title">Providing for COVID-19 Response and Recovery Interventions and Providing Mechanisms to Accelerate the Recovery and Bolster the…</span><span class="chip chip-law">RA 11494</span></div>
+<div class="row" data-status="law" data-role="ca"><span class="bill">HB07884</span><span class="title">Authorizing the President to Expedite the Processing and Issuance of National and Local Permits, Licenses and Certifications in Times…</span><span class="chip chip-law">RA 11517</span></div>
+<div class="row" data-status="passed" data-role="ca"><span class="bill">HB06864</span><span class="title">Establishing Policies, Regulations, and Public Health Safeguards for the Better Normal in the Workplace, Public Places and Communities…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06623</span><span class="title">Establishing Policies and Regulations for the New Normal for the Workplace and Public Spaces and Instituting Penalties for Violations…</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06709</span><span class="title">Establishing a COVID-19 Unemployment Reduction Economic Stimulus (Cures) Fund and Instituting Mechanisms for the Implementation Thereof</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06734</span><span class="title">Institutionalizing the Adopt a Poor Household Program</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06763</span><span class="title">Amending a Provision of Republic Act No.7581, Entitled “an Act Providing Protection to Consumers by Stabilizing the Prices of Basic…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06767</span><span class="title">Requiring Owners of Media Companies to Grant Hazard Pay to Media Workers, and for Other Related Purposes</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-HLT">
+<div class="area-head"><h3>Health Systems</h3><p>A national CDC, a medical reserve corps, hospital construction, health-worker benefits.</p>
+<span class="count">13 authored · 9 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB06144</span><span class="title">Increasing the Bed Capacity of the Cagayan Valley Medical Center (Cvmc) in Tuguegarao City, Province of Cagayan, From Five Hundred…<em class="loc">district</em></span><span class="chip chip-law">RA 11498</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08227</span><span class="title">Establishing a Tertiary General Hospital in the Municipality of Abulug, Province of Cagayan Valley, to Be Known as the Northwestern…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08461</span><span class="title">Granting the President of the Philippines the Power to Suspend the Scheduled Increase in Philhealth Premium Rates, Amending for the…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08999</span><span class="title">Instituting the Medical Reserve Corps</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09007</span><span class="title">Regulating the Manufacture, Use, Sale, Packaging, Distribution, Advertisement and Promotion of Electronic Nicotine and Non-Nicotine…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09061</span><span class="title">Providing for a Physician’S Act Repealing for the Purpose Republic Act No. 2382, as Amended, Otherwise Known as the &quot;Medical Act of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09072</span><span class="title">Providing for a Free Annual Medical Check-Up for Filipinos</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09389</span><span class="title">Providing for a Comprehensive Nursing Law, Promoting a More Responsive and Effective Health Care System</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09560</span><span class="title">Providing for the Modernization of the Public Health Emergency Preparedness and Response Capabilities, Establishing for This Purpose…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10697</span><span class="title">Establishing the National Center for Geriatric Health and Research Institute, Defining Its Powers and Functions, Creating Regional…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10701</span><span class="title">Granting Mandatory Continuing Benefits to Public, Private, and Barangay Health Workers During the COVID-19 Pandemic and Other Future…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB04144</span><span class="title">Establishing a Thirty (30) - Bed District Satellite Hospital of the Cagayan Valley Medical Center in Barangay Pinili, Municipality of…<em class="loc">district</em></span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HJR0033</span><span class="title">By Both Houses of Congress Deferring the Implementation of the Premium Rate Increase by the Philippine Health Insurance Corporation…</span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="law2" data-role="ca"><span class="bill">HB00716</span><span class="title">Increasing the Bed Capacity of the Cagayan Valley Medical Center (Cvmc) in Tuguegarao City, Province of Cagayan, From Five Hundred…<em class="loc">district</em></span><span class="chip chip-law2">Folded into law</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00279</span><span class="title">Providing Right of Access to Medical Cannabis as a Compassionate Alternative Means of Medical Treatment, Expanding Research Into Its…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB04093</span><span class="title">Establishing a Free Annual Medical Check Up for Filipinos</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB04816</span><span class="title">Regulating the Trade of Electronic Nicotine and Non-Nicotine Delivery Systems (Ends/Ennds) and Heated Tobacco Products (Htps),…</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06096</span><span class="title">Creating the Center for Disease Prevention and Control, Providing Mechanisms for Epidemic Control</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06140</span><span class="title">Establishing the Philippine Children&#x27;S Medical Center for Visayas and Philippine Children&#x27;S Medical Center for Mindanao<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06213</span><span class="title">Requiring the Mandatory Installation of Hand Sanitizer Dispensers in All Public Transport Terminals, Airports, Seaports, Commercial…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06702</span><span class="title">Penalizing the Dishonesty Or Untruthful Declaration of Any Patient in Times of Public Health Emergency Or Pandemic, Amending for the…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR01225</span><span class="title">Urging the Committee on Appropriations to Allocate an Additional One Billion Pesos (P1,000,000,000) for the Immediate Implementation…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-JUS">
+<div class="area-head"><h3>Justice &amp; Judicial Capacity</h3><p>Court capacity across ten judicial regions; prosecution service and government-lawyer reform.</p>
+<span class="count">23 authored · 2 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB09087</span><span class="title">Granting Survivorship Benefits to the Surviving Legitimate Spouse and Dependent Children of a Deceased Retired Member of the National…</span><span class="chip chip-law">RA 11643</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09086</span><span class="title">Establishing the Philippine Judiciary Marshals Service, Defining Its Powers, Functions, and Organizational Structure</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09088</span><span class="title">Strengthening the Office of the Government Corporate Counsel (Ogcc), Further Professionalizing Its Organization, Upgrading the…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09376</span><span class="title">Granting Philippine Citizenship to Elizabeth Eder Zobel De Ayala</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09403</span><span class="title">Creating Two (2) Additional Branches of the Regional Trial Court in the Twelfth Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09404</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Seventh Judicial Region to Be Stationed in the City of Canlaon,…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09405</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Fourth Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09406</span><span class="title">Creating Two (2) Additional Branches of the Regional Trial Court and One (1) Additional Branch of the Family Court in the Sixth…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09407</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Ninth Judicial Region to Be Stationed in the Municipality of San…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09408</span><span class="title">Creating Seven (7) Additional Branches of the Regional Trial Court and One (1) Additional Branch of the Municipal Trial Court in the…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09409</span><span class="title">Creating Two (2) Additional Branches of the Regional Trial Court and Two (2) Additional Branches of the Municipal Trial Court in…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09581</span><span class="title">Creating Two (2) Additional Branches of the Municipal Trial Court in the Sixth Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10007</span><span class="title">Augmenting the Retirement, Death, and Survivorship Benefits of the Solicitor General, Assistant Solicitors General, Senior State…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10068</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Sixth Judicial Region to Be Stationed in the City of Silay,…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10069</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Second Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10070</span><span class="title">Creating Ten (10) Additional Branches of the Regional Trial Court and Three (3) Additional Branches of the Municipal Trial Court in…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10071</span><span class="title">Creating Two (2) Additional Branches of the Municipal Trial Court in the Sixth Judicial Region to Be Stationed in the Municipalities…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10072</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the Third Judicial Region to Be Stationed in the Municipality of San…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10073</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court and One (1) Additional Branch of the Municipal Trial Court in Cities in…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10074</span><span class="title">Creating One (1) Additional Branch of the Regional Trial Court in the First Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10075</span><span class="title">Creating Four (4) Additional Branches of the Municipal Trial Court in the Second Judicial Region to Be Stationed in the Municipalities…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10076</span><span class="title">Creating Two (2) Additional Branches of the Municipal Trial Court in the Fourth Judicial Region to Be Stationed in the Municipality of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10077</span><span class="title">Creating Three (3) Additional Branches of the Regional Trial Court in the Tenth Judicial Region to Be Stationed in the City of…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB04745</span><span class="title">Strengthening the Office of the Government Corporate Counsel</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05713</span><span class="title">Providing as Aggravating Circumstance When the Victim of a Crime Is a Senior Citizen and Mitigating Circumstance When the Offender Is…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-AGR">
+<div class="area-head"><h3>Agriculture &amp; Food Security</h3><p>Direct cash transfers to smallholder farmers, the coconut levy trust fund, agricultural data systems.</p>
+<span class="count">11 authored · 4 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB07460</span><span class="title">To Declare the City of Davao as the Chocolate and Cacao Production Capital of the Philippines</span><span class="chip chip-law">RA 11547</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB08136</span><span class="title">Declaring the Coconut Levy Assets as a Trust Fund, Providing for Its Management and Utilization, Authorizing the Privatization and…</span><span class="chip chip-law">RA 11524</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB09950</span><span class="title">Authorizing the Department of Agriculture to Provide for Direct Cash Assistance to Farmers Who Are Tilling Two (2) Hectares and Below…</span><span class="chip chip-law">RA 11598</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB06149</span><span class="title">Declaring the Province of Catanduanes as the Abaca Capital of the Philippines</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB07660</span><span class="title">Declaring the Municipality of San Jose in the Province of Batangas, as the “Egg Basket of the Philippines</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09205</span><span class="title">Establishing the Agriculture Information System in All Cities and Municipalities</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09491</span><span class="title">Declaring November of Every Year as National Farmers and Fisherfolk Month</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09575</span><span class="title">Establishing the Young Farmers and Fisherfolk Challenge Program, Creating for the Purpose the Young Farmers and Fisherfolk Challenge…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09576</span><span class="title">Promoting the Development of the Bamboo Industry by Strengthening the Philippine Bamboo Industry Development Council, Creating the…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB02255</span><span class="title">Establishing a Fisheries Research Center in the Municipality of Abulug in the Second District of Cagayan and Appropriating Funds…<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB10379</span><span class="title">Providing for the Development of the Pili Industry, Creating for the Purpose Pili Research and Development Centers, Establishing the…</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00914</span><span class="title">Establishing the Philippine Corn Research Institute</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB03213</span><span class="title">To Declare August of Every Year as National Farmers&#x27; Month</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB03414</span><span class="title">To Establish a Farmer-Government Partnership</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR01209</span><span class="title">Directing the Department of Agriculture to Release Its Criteria in the Identification of Farm to Market Road (Fmr) Projects in the…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-INF">
+<div class="area-head"><h3>Energy, Infrastructure &amp; Regulated Industries</h3><p>LPG safety regulation, energy policy research, telecom and broadcast franchising.</p>
+<span class="count">19 authored · 6 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB07507</span><span class="title">Granting San Miguel Aerocity Inc. a Franchise to Construct, Develop, Establish, Operate, and Maintain a Domestic and International…</span><span class="chip chip-law">RA 11506</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB08860</span><span class="title">Granting Highland Broadcasting Network Corp. a Franchise to Construct, Install, Establish, Operate, and Maintain Radio and Television…<em class="loc">district</em></span><span class="chip chip-law">RA 11542</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB08928</span><span class="title">Establishing the Philippine Energy Research and Policy Institute, Defining Its Objectives, Powers and Functions</span><span class="chip chip-law">RA 11572</span></div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB09323</span><span class="title">Establishing the Regulatory Framework for the Safe Operations of the Liquefied Petroleum Gas Industry, Delineating the Powers and…</span><span class="chip chip-law">RA 11592</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08861</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Panay Telephone Corporation Under Republic Act No. 8704, Entitled…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08862</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Independent Telephone Company, Inc. Under Republic Act No. 8615,…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08871</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Mati Telephone Corporation Under Republic Act No. 8675, Entitled…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08872</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Odiongan Telephone Corporation Under Republic Act No. 8956,…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08873</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Iriga Telephone Company, Inc. Under Republic Act No. 8962,…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08877</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Sultan Kudarat Telephone System, Inc. Under Republic Act No.…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08901</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Soundstream Broadcasting Corporation Under Republic Act No. 8209,…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08911</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to R.C. Yulo Telephone System, Inc. Under Republic Act No. 8348,…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08912</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Racitelcom, Inc. Under Republic Act No. 8606, Entitled “an Act…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08913</span><span class="title">Renewing for Another Twenty-Five (25) Years the Franchise Granted to Marbel Telephone System, Inc. (Mtsi) Under Republic Act No. 8449,…<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09489</span><span class="title">Proclaiming the First Monday of August of Every Year as Linemen Appreciation Day</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09524</span><span class="title">Providing for Mandatory Insurance Coverage and Benefits for All Line Workers</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB06530</span><span class="title">Converting the Ili - Guinamgamman - Rizal Provincial Road, Connecting the Province of Apayao and Province of Cagayan, Into a National…<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB08417</span><span class="title">Converting the Centro Lasam – Sto. Nino – Piat Road Connecting to the Cagayan – Apayao Road Into a National Road<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB08641</span><span class="title">Converting the Junction Labben-Mapurao-Flora, Apayao Road Into a National Road<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="law2" data-role="ca"><span class="bill">HB05642</span><span class="title">Establishing the Regulatory Framework for the Safe Operations of the Liquefied Petroleum Gas (LPG) Industry, Delineating the Powers…</span><span class="chip chip-law2">Folded into law</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00468</span><span class="title">Strengthening the National Electrification Administration by Converting It Into the National Electrification Authority, Defining and…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00472</span><span class="title">Proclaiming the First Monday of August Every Year as Linemen Appreciation Day</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB01191</span><span class="title">Instituting a Driver Education Program, Providing the Implementing Mechanisms Therefor</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB02669</span><span class="title">Requiring All Public Utility Agencies and Companies Or Corporations, Both Public and Private to Repair Any Digging Or Deconstruction…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB03247</span><span class="title">Providing for Additional Insurance Coverage and Benefits for All Linemen and Other Power Line Workers and Other Related Purposes</span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+</section>
+<section class="area" id="s-SOC">
+<div class="area-head"><h3>Social Protection</h3><p>Adoption law reform, senior benefits, indigenous conserved territories, unemployment insurance.</p>
+<span class="count">5 authored · 8 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB08998</span><span class="title">Establishing the Policy, Rules, and Procedures for Domestic Adoption</span><span class="chip chip-law">RA 11642</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10657</span><span class="title">Promoting Philippine Indigenous and Traditional Writing Systems and Providing for Their Protection, Preservation and Conservation</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB10647</span><span class="title">Granting Additional Benefits to Filipino Centenarians, Recognizing Octogenarians and Nonagenarians</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB10653</span><span class="title">Recognizing the Community Conserved Territories and Areas of Indigenous Peoples and Cultural Communities, Establishing for the Purpose…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00328</span><span class="title">Urging the Committee on Appropriations to Restore the 2020 Proposed Budget of the Department of Labor and Employment (Dole) Amounting…</span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB00473</span><span class="title">Providing for a Magna Carta for Workers in the Energy Sector of the Philippines, Authorizing the Collection and Appropriation of Funds…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05581</span><span class="title">Codifying the Alternative Child Care Laws</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05716</span><span class="title">Providing Further Opportunities for Senior Citizens as Employees in Private Entities by Granting Increase Incentives to Private…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05717</span><span class="title">To Amend Republic Act No. 10868, Otherwise Known as the Centenarians Act of 2016 and for Other Purpose</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05718</span><span class="title">To Amend Republic Act 9994,Otherwise Known as the Expanded Senior Citizens Act of 2010 and for Other Purpose</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB05943</span><span class="title">Providing for the Appointment of the Head of Office of the Senior Citizens Affairs (Osca) Amending for the Purpose Section 6, Republic…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB07028</span><span class="title">Instituting a National Unemployment Insurance Program for the Philippines</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR00656</span><span class="title">Calling for an Immediate Investigation, in Aid of Legislation, on the Alleged Anomalous and Illegal Delay Or Lack of Disbursement of…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-EDU">
+<div class="area-head"><h3>Education &amp; Human Capital</h3><p>Lifelong learning frameworks, CHED reform, tech-voc pathways, entrepreneurship training.</p>
+<span class="count">8 authored · 3 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09004</span><span class="title">Institutionalizing the Lifelong Learning Development Framework , Creating a Lifelong Learning Development Council</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10062</span><span class="title">Mandating the Technical Education and Skills Development Authority to Institutionalize a Technical-Vocational Education and Training…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10282</span><span class="title">Strengthening the Commission on Higher Education</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB02256</span><span class="title">Establishing a National High School in Barangay San Juan, Municipality of Rizal, Province of Cagayan, to Be Known as the Florencio L.…<em class="loc">district</em></span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HB09311</span><span class="title">Enhancing the Continuing Professional Development of Filipino Professionals as an Integral Component of the Career Progression and…</span><span class="chip chip-pending">Committee-reported</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00325</span><span class="title">Urging the House Committee on Appropriations to Restore Cuts in the Maintenance and Other Operating Expenses of State Universities and…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01079</span><span class="title">Urging the Presidential Communications Operations Office (Pcoo) to Provide Free Airtime in All Government-Owned and Affiliated Radio…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01098</span><span class="title">Encouraging the Department of Public Works and Highways (Dpwh) to Utilize the National Convergence Initiative (Nci) Platform With the…</span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB08098</span><span class="title">Integrating Road Safety Education in the Curriculum of the Basic Education (K to 12) Program</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB10469</span><span class="title">Promoting Philippine Indigenous and Traditional Writing Systems and Providing for Their Protection, Preservation and Conservation</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR01217</span><span class="title">Strongly Urging the Committee on Appropriations to Support the Call for Higher Subsidy to Protect the Health and Welfare of Students,…</span><span class="chip chip-pending">Filed</span></div>
+</section>
+<section class="area" id="s-ENT">
+<div class="area-head"><h3>Enterprise &amp; Regional Development</h3><p>MSME financing, microfinance, industry-cluster policy, regional development authorities.</p>
+<span class="count">6 authored · 1 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB08957</span><span class="title">Establishing the Philippine Entrepreneurs Academy</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09178</span><span class="title">Further Promoting Entrepreneurship by Strengthening, Empowering, and Enhancing the Financing and Other Support Programs for Micro,…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09533</span><span class="title">Promoting Entrepreneurship by Establishing a Socialized Microfinancing Program for Micro Enterprises Through the Pondo Sa Pagbabago At…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09826</span><span class="title">Creating the Boracay Island Development Authority, Defining Its Powers and Functions<em class="loc">district</em></span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10799</span><span class="title">Institutionalizing Industry Cluster-Based Programs and Projects Through Inter-Local Cooperation and People’S Participation</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02130</span><span class="title">Adopting and Endorsing the North Luzon Growth Corridor (Nlgc) Stategic Plan for the Comprehensive Development of the North Luzon…</span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB06214</span><span class="title">Creating the Boracay Island Development Authority<em class="loc">district</em></span><span class="chip chip-pending">Folded into House-passed bill</span></div>
+</section>
+<section class="area" id="s-CLI">
+<div class="area-head"><h3>Climate &amp; Environment</h3><p>Climate justice, wildlife protection, plastics excise tax.</p>
+<span class="count">4 authored · 0 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09171</span><span class="title">Imposing Excise Tax on Plastic Bags, Thereby Adding a New Section, Designated as Section 150-C, in the National Internal Revenue Code…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB09833</span><span class="title">Providing Stronger Measures for the Conservation and Protection of Wildlife Resources and Their Habitats, Repealing for This Purpose…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR00418</span><span class="title">Expressing the Sense of the House of Representatives for Climate Justice, Strengthened Implementation of Climate Change and…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02605</span><span class="title">Expressing the Sense of the House of Representatives for Climate Justice, Strengthened Implementation of the Philippines Climate…</span><span class="chip chip-pending">Adopted</span></div>
+</section>
+<section class="area" id="s-DEM">
+<div class="area-head"><h3>Democratic Institutions</h3><p>Election postponement law and COMELEC field-office capacity.</p>
+<span class="count">2 authored · 2 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="law" data-role="pa"><span class="bill">HB04933</span><span class="title">Postponing the May 2020 Barangay and Sangguniang Kabataan Elections, Amending for the Purpose Republic Act No. 9164, as Amended by…</span><span class="chip chip-law">RA 11462</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10579</span><span class="title">Strengthening the Field Offices of the Commission on Elections by Upgrading and Creating Certain Positions, Amending for the Purpose…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="law2" data-role="ca"><span class="bill">HB00047</span><span class="title">Postponing the May 2020 Barangay and Sangguniang Kabataan Elections, Amending for the Purpose Republic Act No. 9164, as Amended</span><span class="chip chip-law2">Folded into law</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HB01669</span><span class="title">Reorganizing the COMELEC Offices</span><span class="chip chip-pending">Consolidated</span></div>
+</section>
+<section class="area" id="s-YTH">
+<div class="area-head"><h3>Youth &amp; Sports</h3><p>Athlete development programs and pandemic-era competition protocols.</p>
+<span class="count">4 authored · 0 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10015</span><span class="title">Designating the National Music Competitions for Young Artists as the National Youth Development Program for Music, Defining Its Role…</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="passed" data-role="pa"><span class="bill">HB10504</span><span class="title">Strengthening Local Sports Programs to Develop Young Athletes</span><span class="chip chip-passed">Passed House</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01660</span><span class="title">Urging the Inter-Agency Task Force for the Management of Emerging Infectious Diseases and the Concerned Government Agencies to Include…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02275</span><span class="title">Urging the Inter-Agency Task Force for the Management of Emerging Infectious Diseases, the Department of Health, the Commission on…</span><span class="chip chip-pending">Adopted</span></div>
+</section>
+<section class="area" id="s-CER">
+<div class="area-head"><h3>Recognition Resolutions</h3><p>Ceremonial measures honoring athletes, diplomats, frontline workers, and seafarers.</p>
+<span class="count">12 authored · 3 co-authored</span></div>
+<div class="grouplabel" data-role="pa">Principally authored</div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01064</span><span class="title">Congratulating the Department of Foreign Affairs on the Celebration of Its 122Nd Founding Anniversary, and Commending Its Men and…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01156</span><span class="title">Congratulating and Commending Filipino Pole Vaulter Ernest John &quot;Ej&quot; Obiena for Winning the Bronze Medal in the Eleventh (11Th)…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01265</span><span class="title">Honoring the Work and Contribution of His Excellency Igor Khovaev as Ambassador Extraordinary and Minister Plenipotentiary of the…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01807</span><span class="title">Congratulating and Commending Filipino Tennis Champion, Alexandra “Alex” Eala, for Winning the International Tennis Federation Rafael…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01828</span><span class="title">Congratulating and Commending Dr. Potenciano “Yong” S. Domingo Larrazabal Iii for Being the First Filipino to Conquer the World…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01843</span><span class="title">Congratulating and Commending Filipino Pole Vault Champion Ernest John “Ej” Obiena for Winning the Gold Medal in the Internationales…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01848</span><span class="title">Congratulating Mr. Jay Lord M. Ugaddan and Mr. Richdayne Earth Dwight G. Tumamao for Winning a Gold Medal and a Silver Medal…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01897</span><span class="title">Commending the Filipino Seafarers on Board Mv Fleur N for Exhibiting an Act of Heroism in Rescuing Eighty Six Refugees Drifting for…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR01970</span><span class="title">Expressing Profound Gratitude and Conveying Highest Commendation to All Frontliners in the Fight Against the COVID 19 Pandemic in…</span><span class="chip chip-pending">Filed</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02011</span><span class="title">Congratulating and Commending Hidilyn Diaz for Making History in Winning the Philippines’ First Gold Medal in the Women’S 55-Kilogram…</span><span class="chip chip-pending">Consolidated</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02183</span><span class="title">Recognizing and Commending the Unparalleled Support and Exemplary Mentorship of the Officials of the Philippine Olympic Committee,…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="pa"><span class="bill">HR02428</span><span class="title">Recognizing the Immense Sacrifices, Patriotism and Dedication of All Filipino Athletes Who Qualified for the 2020 Tokyo Summer Olympic…</span><span class="chip chip-pending">Filed</span></div>
+<div class="grouplabel" data-role="ca">Co-authored</div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR00102</span><span class="title">Congratulating and Commending Senator Emmanuel &quot;Manny&quot; Pacquiao for Successfully Gaining the World Boxing Association (Wba)…</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR01513</span><span class="title">Congratulating Camille Calimlim Touton for Her Appointment as Deputy Commissioner of United States of America’S Bureau of Reclamation</span><span class="chip chip-pending">Adopted</span></div>
+<div class="row" data-status="pending" data-role="ca"><span class="bill">HR01613</span><span class="title">Commending and Congratulating Ms. Gloria Diño Steele on Her Appointment as Acting Administrator of the United States Agency for…</span><span class="chip chip-pending">Adopted</span></div>
+</section>
+    <p class="empty" id="empty">No measures match this filter.</p>
+  </div>
+</main>
+
+<section class="notes">
+  <div class="wrap">
+    <h2>Reading this record</h2>
+    <dl>
+      <dt>Principal authorship vs. co-authorship</dt>
+      <dd>In the Philippine House, the principal author drafts and sponsors a measure and defends it in committee and on the floor. Co-authorship signals support for a colleague's measure. The 142 principally authored measures are the substantive record.</dd>
+      <dt>"Passed the House" is a real outcome</dt>
+      <dd>The 18th Congress adjourned in June 2022 with a large volume of House-approved legislation still pending in the Senate. A measure approved on third reading has survived committee scrutiny, floor debate, and two chamber votes.</dd>
+      <dt>Consolidation is normal</dt>
+      <dd>Similar bills are routinely substituted into a single committee measure. Where a bill was folded into a version that later became law, that outcome is noted — the authorship carries forward into the enacted text.</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a href="https://www.linkedin.com/in/samantha-vargas-markham">LinkedIn</a>
+    <a href="mailto:sa4292@columbia.edu">sa4292@columbia.edu</a>
+    <span class="src">Source: House of Representatives legislative database, 18 July 2022</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll('.row'));
+  var areas=[].slice.call(document.querySelectorAll('.area'));
+  var labels=[].slice.call(document.querySelectorAll('.grouplabel'));
+  var btns=[].slice.call(document.querySelectorAll('.filter'));
+  var tally=document.getElementById('tally');
+  var empty=document.getElementById('empty');
+
+  function match(r,f){
+    if(f==='all') return true;
+    if(f==='pa') return r.dataset.role==='pa';
+    if(f==='law') return r.dataset.status==='law'||r.dataset.status==='law2';
+    return r.dataset.status===f;
+  }
+  function apply(f){
+    var n=0;
+    rows.forEach(function(r){
+      var ok=match(r,f);
+      r.classList.toggle('hidden',!ok);
+      if(ok) n++;
+    });
+    labels.forEach(function(l){
+      var sib=[],el=l.nextElementSibling;
+      while(el&&el.classList.contains('row')){sib.push(el);el=el.nextElementSibling;}
+      l.classList.toggle('hidden',sib.every(function(s){return s.classList.contains('hidden')}));
+    });
+    areas.forEach(function(a){
+      var any=[].slice.call(a.querySelectorAll('.row')).some(function(r){return !r.classList.contains('hidden')});
+      a.classList.toggle('hidden',!any);
+    });
+    tally.textContent=n+' measure'+(n===1?'':'s');
+    empty.style.display=n?'none':'block';
+    btns.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.f===f))});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.f)})});
+  apply('all');
+})();
+</script>
+</body>
+</html>
